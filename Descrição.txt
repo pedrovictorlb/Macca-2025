@@ -1,0 +1,149 @@
+ Introdução (8 a 12 linhas) 
+
+Gregor Mendel (1822–1884) foi um monge agostiniano e cientista austríaco cujas descobertas pioneiras no campo da genética marcaram um divisor de águas na biologia. Considerado o "pai da genética", Mendel desenvolveu seus experimentos com plantas de ervilha no mosteiro de Brno, onde formulou as leis básicas da hereditariedade. Suas observações revelaram padrões previsíveis na transmissão de características de geração para geração, estabelecendo os princípios que hoje conhecemos como as Leis de Mendel. Que eventualmente no século XX se tornaram fundamentais para o desenvolvimento da genética moderna. Este trabalho busca apresentar um panorama da vida de Mendel e analisar sua contribuição científica no contexto de sua época e de sua relevância atual.
+
+ 7 divisões de temas
+
+Beatriz Gonçalves - Introdução à vida de Gregor Mendel
+Eduarda Tomaz - Contexto histórico e científico 
+Emelly Oliveira - Experiência com ervilhas (Pisum Sativum)
+Maria Eduarda Leis da hereditariedade
+Pedro Victor - Impacto na genética moderna
+Gustavo Deróbio - Legado e homenagens
+ 
+ Banner 1800px e 180px  (Canva)
+
+Link: https://www.canva.com/design/DAGv_jmbTsQ/TiXMAd6mZbLbGyp5MKrzvQ/edit?utm_content=DAGv_jmbTsQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
+ 15 a 20 Imagens
+
+Site em Html: 
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page Template</title>
+    <style>
+        /* Reset e estilos básicos */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        /* Estilos do cabeçalho */
+        header {
+            background: linear-gradient(135deg, #6e8efb, #a777e3);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        
+        .header-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .header-content p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+        
+        .author {
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            display: block;
+        }
+        
+        hr {
+            border: none;
+            height: 2px;
+            background-color: rgba(255, 255, 255, 0.3);
+            margin: 30px auto;
+            max-width: 200px;
+        }
+        
+        /* Estilos do banner */
+        .banner-placeholder {
+            background-color: rgba(255, 255, 255, 0.2);
+            padding: 60px;
+            border-radius: 8px;
+            margin: 40px 0;
+        }
+        
+        /* Estilos da paleta de cores */
+        .color-palette {
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+        
+        /* Estilos do conteúdo principal */
+        main {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+        
+        section {
+            margin-bottom: 60px;
+        }
+        
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #444;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>LANDING PAGE WEBSITE DESIGN TEMPLATE</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna.</p>
+            
+            <span class="author">Oat starrad</span>
+            
+            <hr>
+            
+            <div class="banner-placeholder">
+                Banner aqui....
+            </div>
+            
+            <hr>
+            
+            <div class="color-palette">
+                <strong>Cores paletadecores.com</strong>
+                <p>Assim que entrar no site Essa será aparência! Para o usuário rola a pagina para baixo ver o conteúdo do site</p>
+            </div>
+        </div>
+    </header>
+    
+    <main>
+        <section>
+            <h2>Conteúdo Principal</h2>
+            <p>Esta é uma seção de exemplo que os usuários verão ao rolar para baixo. Adicione seu conteúdo aqui.</p>
+        </section>
+        
+        <section>
+            <h2>Outra Seção</h2>
+            <p>Mais conteúdo pode ser adicionado nesta seção.</p>
+        </section>
+    </main>
+</body>
+</html>
+
+incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
